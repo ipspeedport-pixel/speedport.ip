@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Router Login – 192.168.1.2 & Speedport IP Anleitung</title>
+    <meta name="description" content="Lernen Sie alles über 192.168.1.2 und Speedport IP Login. Anleitung, Tipps und Hilfe für Router Zugriff und Netzwerk Einstellungen.">
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f9;
+            color: #333;
+        }
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #1e293b;
+            text-align: center;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+            background: white;
+        }
+        .page {
+            display: none;
+        }
+        .active {
+            display: block;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 20px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #0f172a;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+
+    <script>
+        function showPage(pageId) {
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            document.getElementById(pageId).classList.add('active');
+        }
+
+        window.onload = function() {
+            showPage('home');
+        }
+    </script>
+</head>
+<body>
+
+<header>
+    <h1>Router Login Hilfe</h1>
+    <p>192.168.1.2 & Speedport IP einfach erklärt</p>
+</header>
+
+<nav>
+    <a onclick="showPage('home')">Startseite</a>
+    <a onclick="showPage('guide')">Anleitung</a>
+</nav>
+
+<div class="container">
+
+    <!-- Homepage -->
+    <section id="home" class="page">
+        <h2>Willkommen</h2>
+        <p>
+            Die IP-Adresse 192.168.1.2 wird häufig genutzt, um auf Router-Einstellungen zuzugreifen.
+            Sie ermöglicht die Verwaltung von WLAN, Sicherheit und verbundenen Geräten.
+        </p>
+
+        <a class="btn" href="https://speedport-ips.de/" target="_blank">http speedport.ip</a>
+
+        <h2>Was ist 192.168.1.2?</h2>
+        <p>
+            192.168.1.2 ist eine private IP-Adresse im lokalen Netzwerk. Viele Router verwenden
+            solche Adressen für interne Kommunikation und Konfiguration.
+        </p>
+
+        <h3>Typische Nutzung</h3>
+        <p>
+            Diese IP wird verwendet, um Geräte im Netzwerk zu identifizieren oder als Zugang
+            zur Router-Oberfläche zu dienen.
+        </p>
+    </section>
+
+    <!-- Guide Page -->
+    <section id="guide" class="page">
+        <h2>192.168.1.2 Login Anleitung</h2>
+
+        <p>
+            Um auf Ihren Router zuzugreifen, geben Sie die IP-Adresse 192.168.1.2 in die
+            Adressleiste Ihres Browsers ein.
+        </p>
+
+        <h3>Schritt-für-Schritt</h3>
+        <ol>
+            <li>Browser öffnen</li>
+            <li>192.168.1.2 eingeben</li>
+            <li>Login-Daten eingeben</li>
+            <li>Einstellungen verwalten</li>
+        </ol>
+
+        <h3>Häufige Fehler</h3>
+        <p>
+            Falls die Seite nicht lädt, überprüfen Sie Ihre Verbindung oder versuchen Sie eine
+            andere IP wie 192.168.1.1.
+        </p>
+
+        <h3>Sicherheits-Tipps</h3>
+        <p>
+            Nutzen Sie starke Passwörter und aktivieren Sie WPA2 oder WPA3, um Ihr Netzwerk
+            zu schützen.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Router Guide</p>
+</footer>
+
+</body>
+</html>
